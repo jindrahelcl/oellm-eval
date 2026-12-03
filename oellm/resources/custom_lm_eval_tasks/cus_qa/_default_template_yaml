@@ -1,0 +1,16 @@
+# CUS-QA: culturally specific QA for Czechia, Slovakia and Ukraine.
+dataset_path: ufal/cus-qa
+test_split: dev
+output_type: generate_until
+description: "You are an experienced trivia game contestant. Provide a short and correct answer!"
+generation_kwargs:
+  until:
+    - "\n"
+  max_gen_toks: 128
+metric_list:
+  - metric: chrf
+    higher_is_better: true
+  - metric: bleu
+    higher_is_better: true
+metadata:
+  version: 1.0

@@ -634,6 +634,21 @@ task_groups:
       - task: "global_piqa_prompted_{lang}"
         subset: "{lang}"
 
+  # Generative, 0-shot with an instruction prompt: meant for instruct checkpoints.
+  cus-qa:
+    description: "CUS-QA culturally specific QA, cs/sk/uk original-language questions (0-shot, chrF)."
+    suite: lm-eval-harness
+    metric: chrf
+    n_shots: [0]
+    dataset: ufal/cus-qa
+    tasks:
+      - task: cus_qa_text_cz_orig
+        subset: text-CZ
+      - task: cus_qa_text_sk_orig
+        subset: text-SK
+      - task: cus_qa_text_ua_orig
+        subset: text-UA
+
   # PolyMath ships 4 difficulty tiers (low/medium/high/top); each is a
   # separate group so a tier can be run in isolation. EU languages only
   # (de/en/es/fr/it/pt); 0-shot generative, \boxed{} answer + exact_match.

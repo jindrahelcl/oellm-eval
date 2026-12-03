@@ -1,0 +1,5 @@
+include: _default_template_yaml
+task: cus_qa_text_cz_en
+dataset_name: text-CZ
+doc_to_text: "{{question_en}}"
+doc_to_target: "{{answer_en}}"

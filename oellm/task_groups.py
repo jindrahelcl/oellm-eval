@@ -122,6 +122,10 @@ _LANG_ALIAS = {
     "x-csqa-nl": "nld_Latn",
     "x-csqa-pl": "pol_Latn",
     "x-csqa-pt": "por_Latn",
+    # cus-qa: HF configs are `text-<country>` (CZ/SK/UA), one language each.
+    "text-cz": "ces_Latn",
+    "text-sk": "slk_Latn",
+    "text-ua": "ukr_Cyrl",
     # ISO 639-3 three-letter codes (multiblimp HF configs / subsets)
     "bul": "bul_Cyrl",
     "ces": "ces_Latn",
