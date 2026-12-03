@@ -25,6 +25,7 @@ it before comparing runs made with different versions.
 
 ### Added
 
+- `cus-qa` task group: CUS-QA culturally specific QA in Czech, Slovak and Ukrainian (0-shot, chrF), for instruct checkpoints.
 - `bpb-corpus` task group: bits-per-byte on WikiText-2 for comparing small models.
 - `bpb-flores-eu` task group: bits-per-byte on FLORES-200 devtest in the 36 OpenEuroLLM target languages.
 - `bpb-mc-en` task group: gold-answer bits-per-byte on seven English multiple-choice tasks.
